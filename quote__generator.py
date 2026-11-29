@@ -4,7 +4,6 @@ Random Quote Generator
 This program displays a random quote.
 The user can generate quotes multiple times.
 
-Author: Kiran
 """
 
 import random
