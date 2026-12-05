@@ -1,8 +1,7 @@
 """
 Random Quote Generator
 
-This program displays a random quote.
-The user can generate quotes multiple times.
+This program displays a random quote,the user can generate quotes multiple times.
 
 """
 
