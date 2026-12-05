@@ -15,7 +15,6 @@ if not sentence:
 
 
 else:
-    # remove punctuation
     sentence = sentence.translate(str.maketrans("", "", string.punctuation))
 
     words = sentence.lower().split()
